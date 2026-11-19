@@ -150,5 +150,13 @@
     "authors": ["ian-cook"],
     "description": "Authenticate to BigQuery as a service account using ADBC, without running gcloud auth application-default login, refreshing tokens manually, or creating a service account key.",
     "categories": ["Database Connections"]
+  },
+  {
+    "title": "Use GeoArrow WKB with DuckDB and ADBC",
+    "path": "notebooks/use-geoarrow-wkb-with-duckdb-and-adbc.ipynb",
+    "date": "2026-11-20",
+    "authors": ["prabhacloud"],
+    "description": "Query DuckDB geometry values as GeoArrow WKB through ADBC, inspect their Arrow extension type, and convert them to readable WKT.",
+    "categories": ["Data Processing"]
   }
 ]
