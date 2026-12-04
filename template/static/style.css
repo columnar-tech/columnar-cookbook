@@ -615,24 +615,25 @@ table.cookbooks tbody tr:hover {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: clamp(0.75rem, 2.5vw, 1.5rem);
   aspect-ratio: 3 / 1;
   overflow: hidden;
 }
 
 .featured-card:nth-child(1) .featured-card-icon {
-  background: linear-gradient(90deg, #60a5fa, #a78bfa);
+  background: linear-gradient(90deg, #ff9900, #ec7211);
 }
 
 .featured-card:nth-child(2) .featured-card-icon {
-  background: linear-gradient(90deg, #34d399, #22d3d5);
+  background: linear-gradient(90deg, #4285f4, #34a853);
 }
 
 .featured-card:nth-child(3) .featured-card-icon {
-  background: linear-gradient(90deg, #f472b6, #fbbf24);
+  background: linear-gradient(90deg, #60a5fa, #a78bfa);
 }
 
 .featured-card-icon svg {
-  width: clamp(1.5rem, 5vw, 3rem);
+  width: auto;
   height: clamp(1.5rem, 5vw, 3rem);
   fill: #fff;
 }
@@ -682,14 +683,19 @@ table.cookbooks tbody tr:hover {
   }
 
   .featured-card-icon {
+    flex-direction: column;
     flex-shrink: 0;
+    gap: 0.5rem;
     width: 5rem;
     aspect-ratio: 1;
   }
 
   .featured-card-icon svg {
-    width: 2rem;
     height: 2rem;
+  }
+
+  .featured-card-icon svg:not(:only-child) {
+    height: 1.5rem;
   }
 
   table.cookbooks th:nth-child(2),

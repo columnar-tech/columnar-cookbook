@@ -150,5 +150,13 @@
     "authors": ["ian-cook"],
     "description": "Authenticate to BigQuery as a service account using ADBC, without running gcloud auth application-default login, refreshing tokens manually, or creating a service account key.",
     "categories": ["Database Connections"]
+  },
+  {
+    "title": "Athena and Redshift OIDC Federation with ADBC",
+    "path": "notebooks/athena-and-redshift-oidc-federation-with-adbc.ipynb",
+    "date": "2026-12-03",
+    "authors": ["ian-cook"],
+    "description": "Authenticate to Athena and Redshift as an IAM role using ADBC, without running aws sso login, refreshing credentials manually, or creating an IAM user access key.",
+    "categories": ["Database Connections"]
   }
 ]
