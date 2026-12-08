@@ -158,5 +158,13 @@
     "authors": ["ian-cook"],
     "description": "Authenticate to Athena and Redshift as an IAM role using ADBC, without running aws sso login, refreshing credentials manually, or creating an IAM user access key.",
     "categories": ["Database Connections"]
+  },
+  {
+    "title": "Azure SQL and Fabric Workload Identity Federation with ADBC",
+    "path": "notebooks/azure-sql-and-fabric-workload-identity-federation-with-adbc.ipynb",
+    "date": "2026-12-10",
+    "authors": ["ian-cook"],
+    "description": "Authenticate to Azure SQL Database and Fabric as a service principal using ADBC, without running az login, refreshing tokens manually, or creating a client secret.",
+    "categories": ["Database Connections"]
   }
 ]
