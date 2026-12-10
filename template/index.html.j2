@@ -20,7 +20,7 @@
 {%- endblock html_head_css -%}
 
 {% block extra_css %}
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v={{ resources.notebook_meta.style_version }}">
 <link rel="icon" type="image/x-icon" href="/favicon.svg">
 {% endblock extra_css %}
 
