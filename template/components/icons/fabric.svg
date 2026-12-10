@@ -1,0 +1,97 @@
+<svg role="img" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+  <defs>
+    <linearGradient id="fabric-mono-bottom" x1="0" x2="1" y1="0" y2="0"
+      gradientTransform="rotate(-90 28.477 15.524)scale(14.544)"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="currentColor" offset="0" stop-opacity=".5" />
+      <stop stop-color="currentColor" offset=".1" stop-opacity=".549" />
+      <stop stop-color="currentColor" offset=".2" stop-opacity=".618" />
+      <stop stop-color="currentColor" offset=".3" stop-opacity=".688" />
+      <stop stop-color="currentColor" offset=".4" stop-opacity=".768" />
+      <stop stop-color="currentColor" offset=".5" stop-opacity=".829" />
+      <stop stop-color="currentColor" offset=".6" stop-opacity=".885" />
+      <stop stop-color="currentColor" offset=".7" stop-opacity=".921" />
+      <stop stop-color="currentColor" offset=".8" stop-opacity=".953" />
+      <stop stop-color="currentColor" offset="1" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="fabric-mono-bottom-highlight" x1="0" x2="44" y1="0" y2="0"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="currentColor" offset=".1" stop-opacity="1" />
+      <stop stop-color="currentColor" offset=".2" stop-opacity=".996" />
+      <stop stop-color="currentColor" offset=".3" stop-opacity=".993" />
+      <stop stop-color="currentColor" offset=".4" stop-opacity=".991" />
+      <stop stop-color="currentColor" offset=".49" stop-opacity=".989" />
+    </linearGradient>
+    <linearGradient id="fabric-mono-middle" x1="0" x2="0" y1="36.58" y2="18.313"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="currentColor" offset="0" stop-opacity=".4" />
+      <stop stop-color="currentColor" offset=".1" stop-opacity=".419" />
+      <stop stop-color="currentColor" offset=".2" stop-opacity=".454" />
+      <stop stop-color="currentColor" offset=".3" stop-opacity=".499" />
+      <stop stop-color="currentColor" offset=".4" stop-opacity=".552" />
+      <stop stop-color="currentColor" offset=".5" stop-opacity=".612" />
+      <stop stop-color="currentColor" offset=".6" stop-opacity=".679" />
+      <stop stop-color="currentColor" offset=".7" stop-opacity=".751" />
+      <stop stop-color="currentColor" offset=".8" stop-opacity=".829" />
+      <stop stop-color="currentColor" offset=".9" stop-opacity=".912" />
+      <stop stop-color="currentColor" offset="1" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="fabric-mono-middle-highlight" x1="0" x2="44" y1="0" y2="0"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="currentColor" offset=".09" stop-opacity="1" />
+      <stop stop-color="currentColor" offset=".15" stop-opacity="1" />
+      <stop stop-color="currentColor" offset=".2" stop-opacity=".989" />
+      <stop stop-color="currentColor" offset=".3" stop-opacity=".992" />
+      <stop stop-color="currentColor" offset=".4" stop-opacity=".996" />
+      <stop stop-color="currentColor" offset=".5" stop-opacity=".975" />
+      <stop stop-color="currentColor" offset=".6" stop-opacity=".952" />
+      <stop stop-color="currentColor" offset=".7" stop-opacity=".94" />
+      <stop stop-color="currentColor" offset=".75" stop-opacity=".946" />
+    </linearGradient>
+    <linearGradient id="fabric-mono-top" x1="26.368" x2="24.504" y1="19.245" y2="6.627"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="currentColor" offset="0" stop-opacity=".4" />
+      <stop stop-color="currentColor" offset=".1" stop-opacity=".488" />
+      <stop stop-color="currentColor" offset=".2" stop-opacity=".571" />
+      <stop stop-color="currentColor" offset=".3" stop-opacity=".649" />
+      <stop stop-color="currentColor" offset=".4" stop-opacity=".721" />
+      <stop stop-color="currentColor" offset=".5" stop-opacity=".788" />
+      <stop stop-color="currentColor" offset=".6" stop-opacity=".848" />
+      <stop stop-color="currentColor" offset=".7" stop-opacity=".901" />
+      <stop stop-color="currentColor" offset=".8" stop-opacity=".946" />
+      <stop stop-color="currentColor" offset=".9" stop-opacity=".981" />
+      <stop stop-color="currentColor" offset="1" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="fabric-mono-top-highlight" x1="0" x2="1" y1="0" y2="0"
+      gradientTransform="rotate(12.471 -54.643 52.176)scale(17.847)"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="currentColor" offset="0" stop-opacity="1" />
+      <stop stop-color="currentColor" offset=".46" stop-opacity=".92" />
+      <stop stop-color="currentColor" offset="1" stop-opacity="1" />
+    </linearGradient>
+    <!-- Alpha masks preserve highlights using only the inherited color. -->
+    <mask id="fabric-mono-bottom-mask" x="4" y="4" width="40" height="40"
+      maskUnits="userSpaceOnUse" style="mask-type:alpha">
+      <rect x="4" y="4" width="40" height="40" fill="url(#fabric-mono-bottom-highlight)" />
+    </mask>
+    <mask id="fabric-mono-middle-mask" x="4" y="4" width="40" height="40"
+      maskUnits="userSpaceOnUse" style="mask-type:alpha">
+      <rect x="4" y="4" width="40" height="40" fill="url(#fabric-mono-middle-highlight)" />
+    </mask>
+    <mask id="fabric-mono-top-mask" x="4" y="4" width="40" height="40"
+      maskUnits="userSpaceOnUse" style="mask-type:alpha">
+      <rect x="4" y="4" width="40" height="40" fill="url(#fabric-mono-top-highlight)" />
+    </mask>
+  </defs>
+  <g transform="matrix(12.8 0 0 12.8 -51.2 -51.2)">
+    <path
+      d="M10.075 32.167c-4.06.657-5.392 3.345-5.71 4.164A5.6 5.6 0 0 0 4 38.326a5.65 5.65 0 0 0 5.003 5.595c.792.114 1.688.108 2.692-.039l4.613-.637a2.93 2.93 0 0 0 2.421-2.127l2.894-10.633-11.547 1.683z"
+      fill="url(#fabric-mono-bottom)" mask="url(#fabric-mono-bottom-mask)" />
+    <path
+      d="M12.899 21.236c-3.901.706-4.87 1.962-5.514 3.932L4.279 36.577s.992-3.633 5.796-4.41l18.352-2.673.136-.022a1.71 1.71 0 0 0 1.388-1.244l2.73-9.915z"
+      fill="url(#fabric-mono-middle)" mask="url(#fabric-mono-middle-mask)" />
+    <path
+      d="m12.899 21.235 26.938-3.98a1.6 1.6 0 0 0 1.323-1.17l2.78-10.06q.059-.211.059-.43A1.603 1.603 0 0 0 42.2 4.013L16.498 7.81a7.2 7.2 0 0 0-5.777 5.193L7.013 26.438c.744-2.717 1.202-4.355 5.886-5.203"
+      fill="url(#fabric-mono-top)" mask="url(#fabric-mono-top-mask)" />
+  </g>
+</svg>
