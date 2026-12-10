@@ -1,4 +1,5 @@
 from datetime import date
+from hashlib import sha256
 from pathlib import Path
 from shutil import copy
 
@@ -30,6 +31,12 @@ def copy_static_files() -> None:
         print(f"Copied: {source} -> {destination}")
 
 
+def get_style_version() -> str:
+    # Changes whenever style.css changes, so browsers don't reuse a cached copy
+    css = (ROOT / TEMPLATE / "static" / "style.css").read_bytes()
+    return sha256(css).hexdigest()[:8]
+
+
 def load_exporter() -> HTMLExporter:
     c = Config()
     c.HTMLExporter.extra_template_basedirs = [str(ROOT)]
@@ -53,6 +60,7 @@ def get_og_mtime() -> float:
 def get_html_mtime() -> float:
     paths = []
     paths.extend((ROOT / TEMPLATE).rglob("*.j2"))
+    paths.append(ROOT / TEMPLATE / "static" / "style.css")
     paths.append(ROOT / "scripts" / "build.py")
     paths.append(ROOT / "registry.json")
     paths.append(ROOT / "authors.json")
@@ -64,6 +72,7 @@ def build_notebooks(registry: list[RegistryEntry], authors: dict[str, Author]) -
     html_exporter = load_exporter()
     html_mtime = get_html_mtime()
     og_mtime = get_og_mtime()
+    style_version = get_style_version()
 
     for entry in registry:
         notebook_path = ROOT / entry.path
@@ -108,6 +117,7 @@ def build_notebooks(registry: list[RegistryEntry], authors: dict[str, Author]) -
                 "categories": entry.categories,
                 "og_image_url": f"{SITE_URL}/{notebook_slug}/{og_image_filename}",
                 "page_url": f"{SITE_URL}/{notebook_slug}",
+                "style_version": style_version,
             }
             resources = {"notebook_meta": notebook_meta}
             (body, _) = html_exporter.from_notebook_node(notebook, resources=resources)
@@ -128,7 +138,7 @@ def jinja_environment() -> Environment:
 def build_home_page(registry: list[RegistryEntry], authors: dict[str, Author]) -> None:
     env = jinja_environment()
     template = env.get_template("home.html.j2")
-    html = template.render(registry=registry, authors=authors)
+    html = template.render(registry=registry, authors=authors, style_version=get_style_version())
 
     build_path = BUILD_DIR / "index.html"
     build_path.write_text(html, encoding="utf-8")
